@@ -1,160 +1,160 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "predictions": {
     "Adams": {
-      "probability": 0.829800009727478,
+      "probability": 0.8679999709129333,
       "reason": "wind + wet ground"
     },
     "Asotin": {
-      "probability": 0.11569999903440475,
-      "reason": ""
+      "probability": 0.6237999796867371,
+      "reason": "wind + wet ground"
     },
     "Benton": {
-      "probability": 0.6111000180244446,
+      "probability": 0.8044999837875366,
       "reason": "wind + wet ground"
     },
     "Chelan": {
-      "probability": 0.22190000116825104,
+      "probability": 0.6881999969482422,
       "reason": "wind + wet ground"
     },
     "Clallam": {
-      "probability": 0.07360000163316727,
-      "reason": ""
-    },
-    "Clark": {
-      "probability": 0.4684999883174896,
+      "probability": 0.4106000065803528,
       "reason": "wind + wet ground"
     },
+    "Clark": {
+      "probability": 0.10729999840259552,
+      "reason": ""
+    },
     "Columbia": {
-      "probability": 0.20720000565052032,
+      "probability": 0.3165999948978424,
       "reason": "wind + wet ground"
     },
     "Cowlitz": {
-      "probability": 0.593999981880188,
+      "probability": 0.4885999858379364,
       "reason": "wind + wet ground"
     },
     "Douglas": {
-      "probability": 0.38920000195503235,
+      "probability": 0.9229999780654907,
       "reason": "wind + wet ground"
     },
     "Ferry": {
-      "probability": 0.3630000054836273,
+      "probability": 0.364300012588501,
       "reason": "wind + wet ground"
     },
     "Franklin": {
-      "probability": 0.6151999831199646,
+      "probability": 0.8342000246047974,
       "reason": "wind + wet ground"
     },
     "Garfield": {
-      "probability": 0.5295000076293945,
-      "reason": "wind + wet ground"
+      "probability": 0.03460000082850456,
+      "reason": ""
     },
     "Grant": {
-      "probability": 0.7724999785423279,
+      "probability": 0.8119999766349792,
       "reason": "wind + wet ground"
     },
     "Grays Harbor": {
-      "probability": 0.04149999842047691,
+      "probability": 0.1080000028014183,
       "reason": ""
     },
     "Island": {
-      "probability": 0.043699998408555984,
-      "reason": ""
+      "probability": 0.7443000078201294,
+      "reason": "wind + wet ground"
     },
     "Jefferson": {
-      "probability": 0.0568000003695488,
+      "probability": 0.05040000006556511,
       "reason": ""
     },
     "King": {
-      "probability": 0.09539999812841415,
-      "reason": ""
+      "probability": 0.25369998812675476,
+      "reason": "wind + wet ground"
     },
     "Kitsap": {
-      "probability": 0.29589998722076416,
+      "probability": 0.2126999944448471,
       "reason": "wind + wet ground"
     },
     "Kittitas": {
-      "probability": 0.4399000108242035,
+      "probability": 0.7475000023841858,
       "reason": "wind + wet ground"
     },
     "Klickitat": {
-      "probability": 0.9376999735832214,
+      "probability": 0.8460000157356262,
       "reason": "wind + wet ground"
     },
     "Lewis": {
-      "probability": 0.4587000012397766,
+      "probability": 0.23270000517368317,
       "reason": "wind + wet ground"
     },
     "Lincoln": {
-      "probability": 0.8543999791145325,
+      "probability": 0.9189000129699707,
       "reason": "wind + wet ground"
     },
     "Mason": {
-      "probability": 0.19789999723434448,
+      "probability": 0.16899999976158142,
       "reason": ""
     },
     "Okanogan": {
-      "probability": 0.20819999277591705,
+      "probability": 0.9345999956130981,
       "reason": "wind + wet ground"
     },
     "Pacific": {
-      "probability": 0.44530001282691956,
+      "probability": 0.3109000027179718,
       "reason": "wind + wet ground"
     },
     "Pend Oreille": {
-      "probability": 0.1128000020980835,
-      "reason": ""
+      "probability": 0.8299000263214111,
+      "reason": "wind + wet ground"
     },
     "Pierce": {
-      "probability": 0.8791000247001648,
+      "probability": 0.6845999956130981,
       "reason": "wind + wet ground"
     },
     "San Juan": {
-      "probability": 0.10379999876022339,
-      "reason": ""
-    },
-    "Skagit": {
-      "probability": 0.11469999700784683,
-      "reason": ""
-    },
-    "Skamania": {
-      "probability": 0.4133000075817108,
+      "probability": 0.9485999941825867,
       "reason": "wind + wet ground"
     },
+    "Skagit": {
+      "probability": 0.2337999939918518,
+      "reason": "wind + wet ground"
+    },
+    "Skamania": {
+      "probability": 0.040300000458955765,
+      "reason": ""
+    },
     "Snohomish": {
-      "probability": 0.43799999356269836,
+      "probability": 0.7893000245094299,
       "reason": "wind + wet ground"
     },
     "Spokane": {
-      "probability": 0.35589998960494995,
+      "probability": 0.31679999828338623,
       "reason": "wind + wet ground"
     },
     "Stevens": {
-      "probability": 0.1315000057220459,
-      "reason": ""
+      "probability": 0.913100004196167,
+      "reason": "wind + wet ground"
     },
     "Thurston": {
-      "probability": 0.6484000086784363,
+      "probability": 0.7117000222206116,
       "reason": "wind + wet ground"
     },
     "Wahkiakum": {
-      "probability": 0.8050000071525574,
+      "probability": 0.666100025177002,
       "reason": "wind + wet ground"
     },
     "Walla Walla": {
-      "probability": 0.5892999768257141,
-      "reason": "wind + wet ground"
+      "probability": 0.07280000299215317,
+      "reason": ""
     },
     "Whatcom": {
-      "probability": 0.22849999368190765,
-      "reason": "wind + wet ground"
+      "probability": 0.09160000085830688,
+      "reason": ""
     },
     "Whitman": {
-      "probability": 0.05260000005364418,
+      "probability": 0.1274999976158142,
       "reason": ""
     },
     "Yakima": {
-      "probability": 0.8913999795913696,
+      "probability": 0.7915999889373779,
       "reason": "wind + wet ground"
     }
   }
